@@ -1,6 +1,6 @@
 const greetUser = document.getElementById("greetUser");
 const userData = JSON.parse(localStorage.getItem("userData"));
-greetUser.innerText += ` ${userData.name}`;
+greetUser.innerText += `, ${userData.name}`;
 
 const tdyDate = document.getElementById("tdyDate");
 const date = new Date().getDate();
